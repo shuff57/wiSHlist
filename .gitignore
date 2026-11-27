@@ -64,3 +64,9 @@ coverage/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Build output and local secrets
+.next/
+.env
+.env.*
+!.env.example
